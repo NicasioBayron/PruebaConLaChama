@@ -1,6 +1,6 @@
 import tkinter as tk
 import random
-
+#cfrcedcf
 #Crear la ventana
 ventana = tk.Tk()
 ventana.title("App de prueba")
@@ -18,5 +18,3 @@ boton = tk.Button(ventana, text=f"Cambiar color", command=cambiarColor)
 boton.pack(expand=True)
 
 ventana.mainloop()
-
-#holi
